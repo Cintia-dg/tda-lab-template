@@ -56,6 +56,8 @@ La NASA incorporó en la Voyager un disco de oro que incluía distintos sonidos 
 | Velocidad | 61 200 km/h |
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
+
+
 ![imagen](capturas/voyager.jpg){: width="300"}
 Imagen: NASA/JPL,  [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)
 
