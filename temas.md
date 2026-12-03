@@ -46,6 +46,7 @@ Se celebra su día para reconocer su gran logro en la historia de la ciencia y l
 ## 1/12 · Voyager 1
 Voyager 1 es una sonda espacial de la NASA se lanzó el 5 de septiembre de 1977. Esta se convirtió en una gran noticia ya que tras más de 49 años de viaje, se convirtió en el primer objeto humano en situarse a un dia-luz de la Tierra.
 La NASA incorporó en la Voyager un disco de oro que incluía distintos sonidos su objetivo era reflejar la diversidad de la vida y la cultura de la Tierra en posibles civilizaciones terrestres.
+![imagen](capturas/voyager.jpg){: width="300"}
 
 
 
