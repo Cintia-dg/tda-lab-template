@@ -60,7 +60,7 @@ La NASA incorporó en la Voyager un disco de oro que incluía distintos sonidos 
 Imagen: NASA/JPL,  [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)
 
 **Mi Disco de Oro 2026**
-- **Lo que pondría:**la canción "El Poder del Arte" de Robe; junto a la frase "Vivir soñando, soñar para vivir"
+- **Lo que pondría:** la canción "El Poder del Arte" de Robe; junto a la frase "Vivir soñando, soñar para vivir"
 - **Idioma:** Español.
 - **Formato:** Disco de plata con la frase grabada en él.
 
