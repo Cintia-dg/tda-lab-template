@@ -47,6 +47,8 @@ Se celebra su día para reconocer su gran logro en la historia de la ciencia y l
 Voyager 1 es una sonda espacial de la NASA se lanzó el 5 de septiembre de 1977. Esta se convirtió en una gran noticia ya que tras más de 49 años de viaje, se convirtió en el primer objeto humano en situarse a un dia-luz de la Tierra.
 La NASA incorporó en la Voyager un disco de oro que incluía distintos sonidos su objetivo era reflejar la diversidad de la vida y la cultura de la Tierra en posibles civilizaciones terrestres.
 [Voyager en NASA](https://science.nasa.gov/mission/voyager/voyager-1/)
+
+
 | Dato | Voyager 1 |
 |---|---|
 | Lanzamiento | 5 de septiembre de 1977 |
@@ -56,6 +58,7 @@ La NASA incorporó en la Voyager un disco de oro que incluía distintos sonidos 
 | Años de viaje | 49 años |
 ![imagen](capturas/voyager.jpg){: width="300"}
 Imagen: NASA/JPL,  [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)
+
 **Mi Disco de Oro 2026**
 - **Lo que pondría:**la canción "El Poder del Arte" de Robe; junto a la frase "Vivir soñando, soñar para vivir"
 - **Idioma:** Español.
