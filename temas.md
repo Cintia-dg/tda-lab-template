@@ -55,9 +55,7 @@ La NASA incorporó en la Voyager un disco de oro que incluía distintos sonidos 
 | Lo que tarda su señal en llegar | 24 horas |
 | Años de viaje | 49 años |
 ![imagen](capturas/voyager.jpg){: width="300"}
-Imagen: NASA/JPL, [Wikimedia Commons].
-(https://commons.wikimedia.org/w/index.php?search=voyager+1&title=Special%3AMediaSearch&type=image)
-
+Imagen: NASA/JPL,  [Wikimedia Commons](https://science.nasa.gov/mission/voyager/voyager-1/)
 
 
 
